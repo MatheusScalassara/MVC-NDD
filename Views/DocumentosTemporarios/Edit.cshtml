@@ -1,0 +1,61 @@
+﻿@model MVC_NDD.Models.DocumentosTemporarios
+
+@{
+	ViewData["Title"] = "Editar";
+}
+
+<h1>Editar</h1>
+
+<h4>DocumentosTemporarios</h4>
+<hr />
+<div class="row">
+	<div class="col-md-4">
+		<form asp-action="Edit">
+			<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+			<input type="hidden" asp-for="Id" />
+			<div class="form-group">
+				<label asp-for="DatadeCriacao" class="control-label"></label>
+				<input asp-for="DatadeCriacao" class="form-control" />
+				<span asp-validation-for="DatadeCriacao" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="DataDeUpload" class="control-label"></label>
+				<input asp-for="DataDeUpload" class="form-control" />
+				<span asp-validation-for="DataDeUpload" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="NomeDoArquivo" class="control-label"></label>
+				<input asp-for="NomeDoArquivo" class="form-control" />
+				<span asp-validation-for="NomeDoArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="CaminhoDoArquivo" class="control-label"></label>
+				<input asp-for="CaminhoDoArquivo" class="form-control" />
+				<span asp-validation-for="CaminhoDoArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="TipoDeArquivo" class="control-label"></label>
+				<input asp-for="TipoDeArquivo" class="form-control" />
+				<span asp-validation-for="TipoDeArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="ResponsavelPeloArquivo" class="control-label"></label>
+				<input asp-for="ResponsavelPeloArquivo" class="form-control" />
+				<span asp-validation-for="ResponsavelPeloArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<input type="submit" value="Save" class="btn btn-primary" />
+			</div>
+		</form>
+	</div>
+</div>
+
+<div>
+	<a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}

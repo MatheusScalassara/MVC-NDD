@@ -1,0 +1,51 @@
+﻿@model MVC_NDD.Models.Gestores
+
+@{
+	ViewData["Title"] = "Deletar";
+}
+
+<h1>Deletar</h1>
+
+<h3>Tem certeza que deseja deletar isso?</h3>
+<div>
+	<h4>Gestores</h4>
+	<hr />
+	<dl class="row">
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.nome)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.nome)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.email)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.email)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.senha)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.senha)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.empresa)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.empresa)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.cargo)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.cargo)
+		</dd>
+	</dl>
+
+	<form asp-action="Delete">
+		<input type="hidden" asp-for="Id" />
+		<input type="submit" value="Delete" class="btn btn-danger" /> |
+		<a asp-action="Index">Back to List</a>
+	</form>
+</div>

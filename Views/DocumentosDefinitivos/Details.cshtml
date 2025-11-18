@@ -1,0 +1,60 @@
+﻿@model MVC_NDD.Models.DocumentosDefinitivos
+
+@{
+	ViewData["Title"] = "Detalhes";
+}
+
+<h1>Detalhes</h1>
+
+<div>
+	<h4>DocumentosDefinitivos</h4>
+	<hr />
+	<dl class="row">
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.DatadeCriacao)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.DatadeCriacao)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.DataDeUpload)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.DataDeUpload)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.NomeDoArquivo)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.NomeDoArquivo)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.CaminhoDoArquivo)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.CaminhoDoArquivo)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.TipoDeArquivo)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.TipoDeArquivo)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.ResponsavelPeloArquivo)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.ResponsavelPeloArquivo)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.tempoDeArmazenamento)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.tempoDeArmazenamento)
+		</dd>
+	</dl>
+</div>
+<div>
+	<a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+	<a asp-action="Index">Back to List</a>
+</div>

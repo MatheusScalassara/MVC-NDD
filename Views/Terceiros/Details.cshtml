@@ -1,0 +1,36 @@
+﻿@model MVC_NDD.Models.Terceiros
+
+@{
+	ViewData["Title"] = "Detalhes";
+}
+
+<h1>Detalhes</h1>
+
+<div>
+	<h4>Terceiros</h4>
+	<hr />
+	<dl class="row">
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.razaoSocial)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.razaoSocial)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.cnpj)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.cnpj)
+		</dd>
+		<dt class="col-sm-2">
+			@Html.DisplayNameFor(model => model.entidade)
+		</dt>
+		<dd class="col-sm-10">
+			@Html.DisplayFor(model => model.entidade)
+		</dd>
+	</dl>
+</div>
+<div>
+	<a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+	<a asp-action="Index">Back to List</a>
+</div>

@@ -1,0 +1,65 @@
+﻿@model MVC_NDD.Models.DocumentosDefinitivos
+
+@{
+	ViewData["Title"] = "Criar";
+}
+
+<h1>Criar</h1>
+
+<h4>DocumentosDefinitivos</h4>
+<hr />
+<div class="row">
+	<div class="col-md-4">
+		<form asp-action="Create">
+			<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+			<div class="form-group">
+				<label asp-for="DatadeCriacao" class="control-label"></label>
+				<input asp-for="DatadeCriacao" class="form-control" />
+				<span asp-validation-for="DatadeCriacao" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="DataDeUpload" class="control-label"></label>
+				<input asp-for="DataDeUpload" class="form-control" />
+				<span asp-validation-for="DataDeUpload" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="NomeDoArquivo" class="control-label"></label>
+				<input asp-for="NomeDoArquivo" class="form-control" />
+				<span asp-validation-for="NomeDoArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="CaminhoDoArquivo" class="control-label"></label>
+				<input asp-for="CaminhoDoArquivo" class="form-control" />
+				<span asp-validation-for="CaminhoDoArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="TipoDeArquivo" class="control-label"></label>
+				<input asp-for="TipoDeArquivo" class="form-control" />
+				<span asp-validation-for="TipoDeArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="ResponsavelPeloArquivo" class="control-label"></label>
+				<input asp-for="ResponsavelPeloArquivo" class="form-control" />
+				<span asp-validation-for="ResponsavelPeloArquivo" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="tempoDeArmazenamento" class="control-label"></label>
+				<input asp-for="tempoDeArmazenamento" class="form-control" />
+				<span asp-validation-for="tempoDeArmazenamento" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<input type="submit" value="Create" class="btn btn-primary" />
+			</div>
+		</form>
+	</div>
+</div>
+
+<div>
+	<a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}

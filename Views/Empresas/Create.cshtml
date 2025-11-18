@@ -1,0 +1,50 @@
+﻿@model MVC_NDD.Models.Empresa
+
+@{
+	ViewData["Title"] = "Criar";
+}
+
+<h1>Criar</h1>
+
+<h4>Empresa</h4>
+<hr />
+<div class="row">
+	<div class="col-md-4">
+		<form asp-action="Create">
+			<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+			<div class="form-group">
+				<label asp-for="razaoSocial" class="control-label"></label>
+				<input asp-for="razaoSocial" class="form-control" />
+				<span asp-validation-for="razaoSocial" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="cnpj" class="control-label"></label>
+				<input asp-for="cnpj" class="form-control" />
+				<span asp-validation-for="cnpj" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="iss" class="control-label"></label>
+				<input asp-for="iss" class="form-control" />
+				<span asp-validation-for="iss" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<label asp-for="ramodeatuacao" class="control-label"></label>
+				<input asp-for="ramodeatuacao" class="form-control" />
+				<span asp-validation-for="ramodeatuacao" class="text-danger"></span>
+			</div>
+			<div class="form-group">
+				<input type="submit" value="Create" class="btn btn-primary" />
+			</div>
+		</form>
+	</div>
+</div>
+
+<div>
+	<a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}
